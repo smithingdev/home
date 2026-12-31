@@ -198,6 +198,12 @@
 			<path class="cell" d="M9 9h2.5v2.5H9Z" />
 		</svg>
 	</a>
+	<a href="https://deshielo.smithing.dev" aria-label="Deshielo" title="Deshielo">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M3 3h8v3.5H3Z M13 3h8v3.5h-8Z M3 9h8v3.5H3Z M5 18.5h10V21H5Z" />
+			<path class="cell" d="M15 12.5h3v3h-3Z" />
+		</svg>
+	</a>
 </nav>
 
 <!-- ═══════════ HERO — the name is the material ═══════════ -->
