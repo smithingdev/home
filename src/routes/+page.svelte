@@ -192,6 +192,12 @@
 			<path class="cell" d="M4.5 4.5h3v3h-3Z M10.5 10.5h3v3h-3Z M16.5 16.5h3v3h-3Z" />
 		</svg>
 	</a>
+	<a href="https://abisal.smithing.dev" aria-label="Abisal" title="Abisal">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M12 6 a6 6 0 1 0 0.01 0 M12 3v3 M12 18v3 M3 12h3 M18 12h3 M5.6 5.6l2.2 2.2 M16.2 16.2l2.2 2.2 M18.4 5.6l-2.2 2.2 M7.8 16.2l-2.2 2.2" />
+			<path class="cell" d="M9 9h2.5v2.5H9Z" />
+		</svg>
+	</a>
 </nav>
 
 <!-- ═══════════ HERO — the name is the material ═══════════ -->
