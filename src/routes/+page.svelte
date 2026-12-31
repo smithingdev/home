@@ -210,6 +210,12 @@
 			<path class="cell" d="M10.5 15.5h3v3h-3Z" />
 		</svg>
 	</a>
+	<a href="https://verbena.smithing.dev" aria-label="Verbena" title="Verbena">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M12 2v3 M9 5h6 M12 5c-4.5 0-6.5 3-6.5 6.5S7.500 18 12 18s6.500-3 6.500-6.500S16.500 5 12 5 M9 18h6 M12 18v4" />
+			<path class="cell" d="M12 9l2.5 2.5-2.5 2.5-2.5-2.5Z" />
+		</svg>
+	</a>
 </nav>
 
 <!-- ═══════════ HERO — the name is the material ═══════════ -->
