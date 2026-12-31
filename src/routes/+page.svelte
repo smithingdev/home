@@ -204,6 +204,12 @@
 			<path class="cell" d="M15 12.5h3v3h-3Z" />
 		</svg>
 	</a>
+	<a href="https://almacigo.smithing.dev" aria-label="Almácigo" title="Almácigo">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M12 21v-9 M12 12C12 8 9 6 4 6c0 4 3 6 8 6 M12 12c0-5 3-8 8-8 0 5-3 8-8 8 M7 21h10" />
+			<path class="cell" d="M10.5 15.5h3v3h-3Z" />
+		</svg>
+	</a>
 </nav>
 
 <!-- ═══════════ HERO — the name is the material ═══════════ -->
