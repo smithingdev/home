@@ -186,7 +186,7 @@
 			<path d="M3 5h18v6h-6v6H9v-6H3Z M9 5v6h6V5 M9 11h6" />
 		</svg>
 	</a>
-	<a href="https://rescoldo.smithing.dev" aria-label="Rescoldo" title="Rescoldo">
+	<a href="https://trazo.smithing.dev" aria-label="Trazo" title="Trazo">
 		<svg viewBox="0 0 24 24" aria-hidden="true">
 			<path d="M3 3h18v18H3Z M9 3v18 M15 3v18 M3 9h18 M3 15h18" />
 			<path class="cell" d="M4.5 4.5h3v3h-3Z M10.5 10.5h3v3h-3Z M16.5 16.5h3v3h-3Z" />
