@@ -179,22 +179,19 @@
 
 </script>
 
-<!-- ═══════════ NAV ═══════════ -->
-<nav class="nav">
-	<a href="/" class="brand">smithing<span class="brand-tld">.dev</span></a>
-	<div class="nav-links">
-		<a href="https://lumbre.smithing.dev" aria-label="Tetris" title="Tetris">
-			<svg viewBox="0 0 24 24" aria-hidden="true">
-				<path d="M3 5h18v6h-6v6H9v-6H3Z M9 5v6h6V5 M9 11h6" />
-			</svg>
-		</a>
-		<a href="https://sudoku.smithing.dev" aria-label="Sudoku" title="Sudoku">
-			<svg viewBox="0 0 24 24" aria-hidden="true">
-				<path d="M3 3h18v18H3Z M9 3v18 M15 3v18 M3 9h18 M3 15h18" />
-				<path class="cell" d="M4.5 4.5h3v3h-3Z M10.5 10.5h3v3h-3Z M16.5 16.5h3v3h-3Z" />
-			</svg>
-		</a>
-	</div>
+<!-- ═══════════ GAMES ═══════════ -->
+<nav class="games">
+	<a href="https://lumbre.smithing.dev" aria-label="Tetris" title="Tetris">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M3 5h18v6h-6v6H9v-6H3Z M9 5v6h6V5 M9 11h6" />
+		</svg>
+	</a>
+	<a href="https://rescoldo.smithing.dev" aria-label="Rescoldo" title="Rescoldo">
+		<svg viewBox="0 0 24 24" aria-hidden="true">
+			<path d="M3 3h18v18H3Z M9 3v18 M15 3v18 M3 9h18 M3 15h18" />
+			<path class="cell" d="M4.5 4.5h3v3h-3Z M10.5 10.5h3v3h-3Z M16.5 16.5h3v3h-3Z" />
+		</svg>
+	</a>
 </nav>
 
 <!-- ═══════════ HERO — the name is the material ═══════════ -->
@@ -207,50 +204,27 @@
 </header>
 
 <style>
-	/* ═══════════ NAV ═══════════ */
-	.nav {
+	/* ═══════════ GAMES ═══════════ */
+	.games {
 		position: fixed;
-		top: 0;
-		left: 0;
-		right: 0;
+		right: 2rem;
+		bottom: 2rem;
 		z-index: 80;
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		padding: 1.1rem 2rem;
-		font-family: var(--font-mono);
-		font-size: 0.72rem;
-		letter-spacing: 0.04em;
-		background: color-mix(in oklab, var(--ground) 82%, transparent);
-		backdrop-filter: blur(10px);
-		-webkit-backdrop-filter: blur(10px);
-		border-bottom: 1px solid var(--line);
-	}
-
-	.brand {
-		font-weight: 600;
-		color: var(--ink);
-	}
-	.brand-tld {
-		color: var(--ember);
-	}
-
-	.nav-links {
 		display: flex;
 		gap: 1.2rem;
 	}
 	/* heats fast, cools slow */
-	.nav-links a {
+	.games a {
 		display: inline-flex;
 		color: var(--ink-2);
 		transition: color 1.8s ease;
 	}
-	.nav-links a:hover,
-	.nav-links a:focus-visible {
+	.games a:hover,
+	.games a:focus-visible {
 		color: var(--ember);
 		transition: color 0.12s;
 	}
-	.nav-links svg {
+	.games svg {
 		width: 1.35rem;
 		height: 1.35rem;
 		fill: none;
@@ -259,7 +233,7 @@
 		stroke-linecap: round;
 		stroke-linejoin: round;
 	}
-	.nav-links .cell {
+	.games .cell {
 		fill: currentColor;
 		stroke: none;
 	}
@@ -324,8 +298,9 @@
 	}
 
 	@media (max-width: 560px) {
-		.nav {
-			padding: 1.1rem 1rem;
+		.games {
+			right: 1rem;
+			bottom: 1rem;
 		}
 	}
 
